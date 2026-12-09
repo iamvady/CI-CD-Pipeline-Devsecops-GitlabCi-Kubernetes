@@ -39,7 +39,7 @@ This infrastructure setup allows for a scalable, containerized deployment of the
 
 The CI/CD pipeline flow follows a Git flow branching strategy. Feature branches are created for new features and bug fixes. Merge requests trigger the CI/CD pipeline, which includes stages for building, testing, and deploying the application. The pipeline ensures that only code that passes all checks is merged into the main branch and deployed to production.
 
-More details about the GitLab CI/CD config: [GitLab CI Config](https://github.com/LeDuy0806/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/GitLabCI)
+More details about the GitLab CI/CD config: [GitLab CI Config](https://github.com/iamvady/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/GitLabCI)
 
 ### Git Flow and Key Branches
 
@@ -110,7 +110,7 @@ The pipeline runs when a Merge Request (MR) is created, with two main cases:
 
 The demo project includes the following components :
 
-[FE BE Code](https://github.com/LeDuy0806/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/Code)
+[FE BE Code](https://github.com/iamvady/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/Code)
 
 ### Backend
 
@@ -129,14 +129,14 @@ The database configuration is located in the `Code` directory and includes:
 
 ### CI/CD Pipelines
 
-The CI/CD pipelines are configured using GitLab CI: [GitLab CI Config](https://github.com/LeDuy0806/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/GitLabCI)
+The CI/CD pipelines are configured using GitLab CI: [GitLab CI Config](https://github.com/iamvady/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/GitLabCI)
 
 -   `GitLabCI/todolist-backend-pipeline/`: GitLab CI pipeline configuration for the backend.
 -   `GitLabCI/todolist-frontend-pipeline/`: GitLab CI pipeline configuration for the frontend.
 
 ### Kubernetes
 
-Kubernetes configurations are located in the `Kubernetes` directory and include: [Kubernetes manifest file](https://github.com/LeDuy0806/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/Kubernetes)
+Kubernetes configurations are located in the `Kubernetes` directory and include: [Kubernetes manifest file](https://github.com/iamvady/CI-CD-Pipeline-Devsecops-GitlabCi-Kubernetes/tree/main/Demo/Kubernetes)
 
 -   `Kubernetes/todolist-backend/`: Kubernetes configurations for the backend.
 -   `Kubernetes/todolist-frontend/`: Kubernetes configurations for the frontend.
